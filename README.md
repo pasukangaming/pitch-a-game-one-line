@@ -1,8 +1,8 @@
 # Spin Cycle — Pitch a Game in One Line
 
-![make.fun](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)
-![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/rank.svg)
-![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/reward.svg)
+[![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/pasukangaming/pitch-a-game-one-line/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/pasukangaming/pitch-a-game-one-line/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
 One line, 140 characters, to sell a publisher on a game idea — entered in
 [Pitch a Game in One Line](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
